@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "logiover-edge-apis": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:logiover/logiover-mcp-server"
+      ],
+      "env": {
+        "RAPIDAPI_KEY": "YOUR_RAPIDAPI_KEY"
+      }
+    },
+    "logiover-bulk-scrapers": {
+      "url": "https://mcp.apify.com?tools=logiover/youtube-transcript-scraper,logiover/fiverr-scraper,logiover/kalshi-scraper"
+    }
+  }
+}
